@@ -1,0 +1,22 @@
+<!-- task -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function fun(){
+            o=JSON.parse('{"nama":"lax","dob":"2024-08-03"}')
+            var obj=new Date(o.dob)
+            document.getElementById("a").innerHTML=obj
+        }
+    </script>
+ </head>
+ <body>
+    <p id="a"></p>
+    <button  onclick="fun()">Click Here</button>
+    
+    
+ </body>
+ </html>

@@ -1,0 +1,56 @@
+
+# Dom:
+
+DOM એટલે Document Object Model.
+
+જ્યારે browser HTML page load કરે છે, ત્યારે HTML ને tree structure માં convert કરે છે.
+
+
+
+*Virtual Dom:
+
+React એ Virtual DOM introduce કર્યો.
+
+Virtual DOM એ Real DOM ની lightweight copy છે.
+
+
+*
+
+Virtual DOM એ Real DOM ની lightweight JavaScript copy છે.
+ જ્યારે React માં state અથવા props change થાય છે ત્યારે React નવો Virtual DOM બનાવે છે, જૂના Virtual DOM સાથે compare (Diffing) કરે છે અને માત્ર બદલાયેલ ભાગને Real DOM માં update કરે છે. આ process ને Reconciliation કહે છે 
+અને તે application ને વધુ fast અને efficient બનાવે છે.
+
+
+
+# SPA :Single Page Application
+
+
+Single Page Application (SPA) એવી web application છે જેમાં એક જ HTML page load થાય છે,
+ અને પછી user page change કરે ત્યારે આખું page reload થતું નથી.
+
+
+
+
+****SPA માં શું થાય?
+
+શરૂઆતમાં માત્ર એક વખત page load થાય છે.
+
+index.html
+
+ત્યારબાદ React JavaScript દ્વારા content બદલે છે.
+
+Real Life Example:-
+
+* ધારો તમે YouTube વાપરો છો.
+
+* જ્યારે એક video પરથી બીજા video પર જાઓ:
+
+Video A
+   ↓
+Video B
+
+* આખું YouTube reload થતું નથી.
+
+* માત્ર video અને data બદલાય છે.
+
+* આ SPA નું example છે.

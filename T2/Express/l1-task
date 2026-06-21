@@ -1,0 +1,13 @@
+var express=require("express")
+var app=express()
+
+//route parameter
+
+app.get("/calender/:day/event/:ename",(req,res)=>{
+    res.write("home page")
+    res.send(req.params)
+    res.send("day is ",req.params.day)
+    res.send("event is ",req.params.ename)
+}) 
+
+app.listen(3000)

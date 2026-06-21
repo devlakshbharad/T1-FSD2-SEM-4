@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var data1={
+            "div1":{
+                "name":["A","B","C","D"],
+
+            
+            "age":[10,20,30,40]
+            },
+            "div2":{
+                "name":["E","F","G","H"],
+
+            
+            "age":[50,60,70,80]
+
+            }
+        }
+        var d1=data1.div1.name
+        var d2=data1.div2.name
+        console.log(d1)
+        console.log(d2)
+        console.log(d1.concat(d2))
+        var d3=d1.concat(d2)
+        console.log(d3.sort())
+        console.log(d3.reverse())
+        d3.forEach(element => {
+            console.log("Hello",element)
+        });
+
+
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

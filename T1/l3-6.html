@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<>, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var font=50
+        function f(font){
+            document.getElementById("temp").style.fontSize=font+"px"
+
+        }
+        function inc(){
+            test=setInterval(()=>{
+                if(font<200){
+                    f(++font)
+                }
+            },100)
+        }
+        function dec(){
+            test=setInterval(()=>{
+                {
+                    if(font>200){
+                        f(--font)
+                    }
+                }
+            },100)
+        }
+        function stop(){
+            clearInterval(test)
+        }
+    </script>
+</head>
+<body>
+    <h1 id="temp" style="font-size: 50px;">
+        Hello
+    </h1>
+    <button onclick="inc()">Incerease</button>
+    <button onclick="dec()">decerease</button>
+    <button onclick="stop()">stop</button>
+    
+</body>
+</html>

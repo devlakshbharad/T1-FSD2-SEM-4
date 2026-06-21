@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var data={
+            name:"abc",
+            age:20,
+             
+            marks:{FSD:20,python:15
+           
+        },
+        fri:["abc","xyz","pqr"],
+        test:[{t1:"x",t2:10},{t3:"y"}],
+        t4:true,
+        t5:null
+
+    }
+    console.log(data)
+    document.writeln(data)
+    console.log(data.friends[2])
+    console.log(data["marks"])
+    console.log(data.marks.python)
+    console.log(data.test[0].test2)
+
+    var d1=JSON.stringify(data) // for convert data into string for show
+
+    document.write(d1)
+    document.write("<h1>"+d1.name+"</h1>")
+
+    var d3='{name:"abc",age:20"}'
+    var d2=JSON.parse(d1)
+    console.log(d2.name)
+    d2["name"]="jkl"
+    console.log(d2.name)
+
+    
+        </script>
+</head>
+<body>
+    
+</body>
+</html>

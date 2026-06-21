@@ -1,0 +1,12 @@
+// use terminal for run code~ node l3-2.js
+var fs=require("fs")
+//fs.mkdirSync("b4")
+fs.writeFileSync("test.txt","Hello")
+var d1=fs.readFileSync("test.txt","utf-8")
+console.log(d1)
+console.log(d1.toString())
+fs.appendFileSync("test.txt","\n how are you")
+var o=fs.readFileSync("test.txt","utf-8")
+console.log(o)
+fs.renameSync("test.txt","r1.txt")
+//fs.unlinkSync("r1.txt")

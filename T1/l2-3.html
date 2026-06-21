@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        const emp=[
+            {"name":"xyz","age":20},
+             {"name":"pqr","age":50},
+              {"name":"mno","age":45},
+            
+        ]
+        console.log(emp.sort())
+        const e=emp.sort((a,b)=>{
+            return b.age-a.age
+        })
+        for (i of e){
+            console.log(i.name,i.age)
+        }
+        console.log(Math.max(...emp.map(e1=>{
+            return e1.age
+        })))
+        function f1(a){
+            var t={}
+            t[a[0]]=a[a.length-1]
+            return t
+        }
+        console.log(f1(["pqr","jkl","abc","xyz","mno"]))
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
